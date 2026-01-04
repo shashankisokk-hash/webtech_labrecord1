@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+<style>
+
+    /* class selector */
+    .red-text {
+        color: red;
+    }
+
+    /* id selector */
+    #big-text {
+        font-size: 30px;
+    }
+
+    /* descendant selector */
+    div p {
+        color: green;
+    }
+
+    /* group selector */
+    h1, h2, h3 {
+        text-align: center;
+    }
+
+    /* universal selector */
+    * {
+        font-family: Arial;
+    }
+
+    body {
+        background-color: bisque;
+    }
+
+</style>
+
+</head>
+<body>
+
+    <h1>Group Selector</h1>
+    <h2>Group Selector</h2>
+
+    <p class="red-text">This is a class selector.</p>
+
+    <p id="big-text">This is an ID selector.</p>
+
+    <div>
+        <p>This paragraph uses a descendant selector.</p>
+    </div>
+
+</body>
+</html>

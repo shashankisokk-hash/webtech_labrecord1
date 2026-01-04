@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+
+        /* Base (Mobile first) */
+        body {
+            background-color: white;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        /* Tablets (min-width: 600px) */
+        @media (min-width: 600px) {
+            body {
+                background-color: rgb(228, 173, 230);
+            }
+
+            .container {
+                width: 80%;
+            }
+        }
+
+        /* Laptops (min-width: 992px) */
+        @media (min-width: 992px) {
+            body {
+                background-color: lightgreen;
+            }
+
+            .container {
+                width: 50%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Responsive Web Page</h2>
+        <p>This box resizes on mobile, tablet, and laptop screens.</p>
+    </div>
+
+</body>
+</html>
